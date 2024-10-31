@@ -23,7 +23,7 @@
         <b>강유진</b>  
       </a>
       <br />
-      🎨 Frontend
+      🛠️ Frontend
     </td>
     <td align="center" width="200">
       <a href="https://github.com/edder773">
