@@ -13,3 +13,8 @@
     - 🛠 [기능 명세서](https://github.com/boostcampwm-2024/web13-CoinsRunner/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 </details>
 
+<details>
+  <summary>📖 회고록</summary>
+  
+  - 1️⃣[11월1일](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%9A%8C%EA%B3%A0)
+</details>
