@@ -16,5 +16,5 @@
 <details>
   <summary>📖 회고록</summary>
   
-  - 1️⃣[11월1일](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%9A%8C%EA%B3%A0)
+  - [11월1일](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%9A%8C%EA%B3%A0)
 </details>
