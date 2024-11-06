@@ -15,7 +15,7 @@
 </details>
 
 <details>
-  <summary>⚒️설계과정</summary>
+  <summary>⚒️설계</summary>
   
   - [기능 명세서](https://github.com/boostcampwm-2024/web13-CoinsRunner/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
   - [화면 설계서](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84)
