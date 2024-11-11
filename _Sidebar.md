@@ -1,5 +1,5 @@
 <details>
-  <summary>📘 프로젝트 소개</summary>
+  <summary>📘프로젝트 소개</summary>
 
   - 👋 [팀원 소개](https://github.com/boostcampwm-2024/web13-CoinsRunner/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
   - 🎞 [프로젝트 소개](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
@@ -9,7 +9,7 @@
 </details>
 
 <details>
-  <summary>📖 회고록</summary>
+  <summary>📖회고록</summary>
   
   - [11월 1일](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%9A%8C%EA%B3%A0)
   - [11월 8일](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%9A%8C%EA%B3%A0#118-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
@@ -20,4 +20,11 @@
   
   - [기능 명세서](https://github.com/boostcampwm-2024/web13-CoinsRunner/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
   - [화면 설계서](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84)
+</details>
+
+<details>
+  <summary>⚙️기술log</summary>
+  
+  - 기술 선정 근거
+  - 트러블 슈팅
 </details>
