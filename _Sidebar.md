@@ -26,5 +26,7 @@
   <summary>⚙️기술log</summary>
   
   - 기술 선정 근거
+    - 프론트엔드
+    - [백엔드](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0#%EB%B0%B1%EC%97%94%EB%93%9C)
   - 트러블 슈팅
 </details>
