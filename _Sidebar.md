@@ -30,5 +30,6 @@
   - 기술 선정 근거
     - [프론트엔드](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0#%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C)
     - [백엔드](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EA%B7%BC%EA%B1%B0#%EB%B0%B1%EC%97%94%EB%93%9C)
+    - [프로그램 아키텍처](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
   - 트러블 슈팅
 </details>
