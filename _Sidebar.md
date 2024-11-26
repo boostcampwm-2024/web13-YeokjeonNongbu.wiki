@@ -5,7 +5,7 @@
   - 🎞 [프로젝트 소개](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
   - ⚙️ [그라운드 룰](https://github.com/boostcampwm-2024/web13-CoinsRunner/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
   - ✨ [기획서](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-
+  - 👊 [기술적 도전](https://github.com/boostcampwm-2024/web13-YeokjeonNongbu/wiki/%EA%B0%81%EC%9E%90%EC%9D%98-%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
 </details>
 
 <details>
